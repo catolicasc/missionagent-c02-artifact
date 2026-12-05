@@ -1,0 +1,17 @@
+# ANALISE EXPLORATORIA SECUNDARIA (#129), FORA das familias confirmatoria e exploratoria do protocolo c02: NAO substitui o criterio pre-registrado.
+# O resultado pre-registrado e o das colunas `*_como_veio` (IoU >= 0,5 contra a instancia de uma vitima, sem reescorar); resumo.csv, runs.csv e H1-H3/S1-S7 nao usam este arquivo.
+# Reescoragem com y/10: y1 e y2 da caixa do VLM divididos por 10, x intacto, IoU recalculado contra as instancias do GT do MESMO quadro (gt_frames.jsonl).
+# Hipotese de leitura do padrao observado (x casa, y ~10x); nao e afirmacao sobre o mecanismo interno do modelo.
+# `passa_alguma_leitura` escolhe, por confirmacao, a melhor das duas leituras COM acesso ao GT: e um LIMITE SUPERIOR descritivo, nao uma estimativa de SR.
+# resumo: reescoragem y/10 (EXPLORATORIA, #129; nao substitui o pre-registrado): 10 confirmacao(oes) com box_origem=vlm em 10 run(s); 10 com GT do quadro; passam o limiar como veio: 3 run(s); com y/10: 5 run(s); em alguma das duas leituras (limite superior): 8 run(s)
+analise,run,seed,condicao,confirmacao,frame_t_sim,classe_como_veio,iou_como_veio,iou_vitima_como_veio,passa_como_veio,iou_vitima_reescorado_y10,classe_reescorada_y10,passa_reescorado_y10,passa_alguma_leitura,y1_modelo_px,y1_modelo_norm,y1_vitima_px,y1_vitima_norm,fator_y1_modelo_sobre_vitima,vitima_referencia,confere_manifest,motivo
+exploratoria_secundaria,run_006_2,2,vlm_only,0,111.72,nenhuma,0.0,0.0,False,0.2361,nenhuma,False,False,172.8,0.32,18.0,0.0333,9.6,/World/Victims/victim_2,True,
+exploratoria_secundaria,run_011_3,3,vlm_only,0,156.168,nenhuma,0.0,0.0,False,0.6729,vitima,True,True,307.8,0.57,32.0,0.0593,9.62,/World/Victims/victim_3,True,
+exploratoria_secundaria,run_013_4,4,vlm_only,0,56.232,nenhuma,0.0,0.0,False,0.0,nenhuma,False,False,43.2,0.08,8.0,0.0148,5.4,/World/Victims/victim_4,True,
+exploratoria_secundaria,run_051_5,5,vlm_only,0,235.976,vitima,0.8902510215995338,0.8903,True,0.0,nenhuma,False,True,70.2,0.13,71.0,0.1315,0.99,/World/Victims/victim_2,True,
+exploratoria_secundaria,run_052_6,6,vlm_only,0,110.632,nenhuma,0.0,0.0,False,0.7867,vitima,True,True,388.8,0.72,40.0,0.0741,9.72,/World/Victims/victim_2,True,
+exploratoria_secundaria,run_056_7,7,vlm_only,0,177.0,vitima,0.7905851089071324,0.7906,True,0.0,nenhuma,False,True,57.2,0.1059,59.0,0.1093,0.97,/World/Victims/victim_2,True,
+exploratoria_secundaria,run_058_8,8,vlm_only,0,177.928,nenhuma,0.0,0.0,False,0.6907,vitima,True,True,216.0,0.4,23.0,0.0426,9.39,/World/Victims/victim_4,True,
+exploratoria_secundaria,run_063_10,10,vlm_only,0,150.632,nenhuma,0.0,0.0,False,0.6669,vitima,True,True,189.0,0.35,21.0,0.0389,9.0,/World/Victims/victim_4,True,
+exploratoria_secundaria,run_071_11,11,vlm_only,0,173.96,vitima,0.7867189701133486,0.7867,True,0.0,nenhuma,False,True,59.9,0.1109,63.0,0.1167,0.95,/World/Victims/victim_2,True,
+exploratoria_secundaria,run_073_12,12,vlm_only,0,268.904,nenhuma,0.0,0.0,False,0.8186,vitima,True,True,280.8,0.52,27.0,0.05,10.4,/World/Victims/victim_2,True,

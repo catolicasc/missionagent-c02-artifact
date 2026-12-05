@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "campanha": "c00_exemplo",
+  "run": "run_003_9",
+  "mission_id": null,
+  "seed": 9,
+  "valida": true,
+  "motivo_invalida": "",
+  "inicio": "1970-01-12T10:46:40-03:00",
+  "fim": "1970-01-12T10:47:33-03:00",
+  "commit_tracking": "eb77f28",
+  "config": {
+    "terrain": "cenario_deslizamento",
+    "ground_truth": {
+      "arquivo": "runs/ground_truth/ground_truth_cenario_deslizamento_9.json",
+      "session_id": "sess-cena-09",
+      "seed": 9,
+      "seed_origem": "people.victims.seed",
+      "terrain": "cenario_deslizamento",
+      "gerado_em": "2026-12-03T10:00:00-03:00"
+    },
+    "vlm_model": "Inkling-2-Mini",
+    "yolo_model": "",
+    "yolo_conf": 0.5,
+    "vlm_pool": null,
+    "yolo_confirm_vlm": null,
+    "limites": {
+      "min_alt_m": 0.5,
+      "max_alt_m": 10.0,
+      "max_radius_m": 15.0
+    },
+    "max_steps": 25,
+    "perception_mode": "hybrid",
+    "orcamento_s": 600.0,
+    "sim_rate": null,
+    "tempo_base": "parede",
+    "clock": {
+      "problema": ""
+    }
+  },
+  "tarefa": "take off, search for people",
+  "condicao": "hibrido",
+  "resultado": {
+    "sucesso": true,
+    "sucesso_agente": true,
+    "criterio": "confirmacao_elegivel_a_<=15m_de_pessoa_estatica_e_complete_task_ok_em_25_passos_e_600s_parede",
+    "passos": 3,
+    "t_primeira_deteccao_s": 47.9,
+    "t_primeira_verdadeira_s": 47.9,
+    "t_primeira_deteccao_parede_s": 47.9,
+    "t_missao_s": 53.0,
+    "t_missao_sim_s": null,
+    "t_missao_parede_s": 53.0,
+    "termino": "complete_task",
+    "resumo_agente": "pessoa encontrada"
+  },
+  "tools": {
+    "contagem": {
+      "takeoff": 1,
+      "search_for_target": 1,
+      "complete_task": 1
+    }
+  },
+  "vlm": {
+    "chamadas": 5,
+    "latencias_ms": [
+      780,
+      820,
+      1100,
+      640,
+      700
+    ],
+    "chamadas_planejamento": 3,
+    "chamadas_visao": 2,
+    "latencias_planejamento_ms": [
+      780,
+      820,
+      1100
+    ],
+    "latencias_visao_ms": [
+      640,
+      700
+    ],
+    "erros": {},
+    "telemetria_ausente": false,
+    "backend_trocado": false,
+    "backend_usado": null,
+    "modelos_usados": [],
+    "trocas_chave": 0,
+    "trocas_backend": 0,
+    "chaves_usadas": [],
+    "erros_por_chave": {},
+    "eventos_pool": []
+  },
+  "trajetoria": {
+    "distancia_m": 8.39,
+    "arquivo": "pose.csv",
+    "amostras": 3
+  },
+  "seguranca": {
+    "agl_min_m": 2.9,
+    "obst_min_m": null,
+    "colisoes": null,
+    "setpoints_recusados": 0,
+    "setpoints_clampados": 1
+  },
+  "deteccao": {
+    "confirmadas": 1,
+    "verdadeiras": 1,
+    "falsos_positivos": 0,
+    "nao_verificaveis": 0,
+    "sem_ground_truth": 0,
+    "sem_pose_medida": 0,
+    "candidatos_nao_pontuados": 0,
+    "raio_fp_m": 15.0,
+    "evidencias": [],
+    "erro_pos_m": [
+      1.41
+    ],
+    "pessoas_reais": 2,
+    "pessoas_animadas": 0,
+    "confirmacoes": [
+      {
+        "t_s": 47.9,
+        "tool": "search_for_target",
+        "classe": "verdadeira",
+        "dist_m": 1.41,
+        "backend": "yolo+vlm",
+        "conf_yolo": 0.8
+      }
+    ],
+    "candidatos": []
+  },
+  "arquivos": [
+    "pose.csv",
+    "range_down.csv",
+    "status.log"
+  ]
+}

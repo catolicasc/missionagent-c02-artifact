@@ -1,0 +1,13 @@
+id,familia,hipotese,metrica,condicao,baseline,alternativa,margem,n_pares,seeds_fora,media_cond,media_base,dif_media,ic_lo,ic_hi,n10,n01,teste,suficiente,p_bruto,p_holm,k_familia
+H1a,confirmatoria,H1 (SR): SR(hibrido) >= SR(vlm_only) - 10 p.p.,sr,hibrido,vlm_only,nao_inferior,0.1,12,,1.0000,0.2500,0.7500,0.5000,1.0000,9,0,nao inferioridade pareada exata (margem -10 p.p.),True,0.0002,0.0010,4
+H1b,confirmatoria,H1 (visao): tentativas de visao(hibrido) < (vlm_only),visao,hibrido,vlm_only,menor,,12,,2.9167,11.8333,-8.9167,-14.2500,-4.0833,,,Wilcoxon pareado exato (menor),True,0.0020,0.0039,4
+H2,confirmatoria,H2: FP(hibrido) < FP(yolo_only),fp,hibrido,yolo_only,menor,,12,,0.0000,0.6667,-0.6667,-0.9167,-0.4167,,,Wilcoxon pareado exato (menor),True,0.0039,0.0039,4
+H3,confirmatoria,H3: SR(hibrido) > SR(varredura_fixa),sr,hibrido,varredura_fixa,maior,,12,,1.0000,0.0000,1.0000,1.0000,1.0000,12,0,McNemar exato (maior),True,0.0002,0.0010,4
+S1,exploratoria,secundario: SR(hibrido) vs SR(yolo_only),sr,hibrido,yolo_only,bilateral,,12,,1.0000,0.3333,0.6667,0.4167,0.9167,8,0,McNemar exato (bilateral),True,0.0078,,
+S2,exploratoria,secundario: FP(hibrido) vs FP(vlm_only),fp,hibrido,vlm_only,bilateral,,12,,0.0000,0.5833,-0.5833,-0.8333,-0.3333,,,Wilcoxon pareado exato (bilateral),True,0.0156,,
+S3,exploratoria,secundario: FP(hibrido) vs FP(varredura_fixa),fp,hibrido,varredura_fixa,bilateral,,12,,0.0000,1.0000,-1.0000,-1.0000,-1.0000,,,Wilcoxon pareado exato (bilateral),True,0.0005,,
+S4,exploratoria,secundario: TTD(hibrido) vs TTD(vlm_only),ttd,hibrido,vlm_only,bilateral,,12,,25.8900,457.8100,-431.9200,-572.8567,-289.3217,,,Wilcoxon pareado exato (bilateral),True,0.0015,,
+S5,exploratoria,secundario: TTD(hibrido) vs TTD(yolo_only),ttd,hibrido,yolo_only,bilateral,,12,,25.8900,406.5342,-380.6442,-528.2600,-230.7858,,,Wilcoxon pareado exato (bilateral),True,0.0122,,
+S6,exploratoria,secundario: TTD(hibrido) vs TTD(varredura_fixa),ttd,hibrido,varredura_fixa,bilateral,,12,,25.8900,600.0000,-574.1100,-579.2467,-569.0058,,,Wilcoxon pareado exato (bilateral),True,0.0005,,
+S7,exploratoria,secundario: abstencoes(hibrido) vs abstencoes(vlm_only),abst,hibrido,vlm_only,bilateral,,12,,1.5833,7.7500,-6.1667,-10.3333,-2.5833,,,Wilcoxon pareado exato (bilateral),True,0.0068,,
+H3e2,confirmatoria_emenda2,H3e2 (Emenda 2): SR(hibrido) > SR(varredura_fixa[emenda2]),sr,hibrido,varredura_fixa[emenda2],maior,,12,,1.0000,1.0000,0.0000,0.0000,0.0000,0,0,McNemar exato (maior),True,1.0000,1.0000,1

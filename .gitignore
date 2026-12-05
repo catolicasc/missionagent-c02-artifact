@@ -1,0 +1,8 @@
+# Emitido por scripts/exportar_publico.py (#136). O que a reproducao do README e os testes gravam de dentro do
+# export; nada disto e parte do artefato (e o .pyc embute o caminho absoluto da maquina de quem rodou).
+/out/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "campanha": "c00_exemplo",
+  "run": "run_007_7",
+  "seed": 7,
+  "valida": true,
+  "motivo_invalida": "",
+  "inicio": "2026-11-20T10:00:00-03:00",
+  "fim": "2026-11-20T10:03:00-03:00",
+  "commit_tracking": "4fa6f4c",
+  "config": {
+    "terrain": "cenario_deslizamento",
+    "vlm_model": "Inkling-2-Mini"
+  },
+  "tarefa": "take off, search for people",
+  "condicao": "hibrido",
+  "resultado": {
+    "sucesso": true,
+    "criterio": "legado",
+    "passos": 7,
+    "t_primeira_deteccao_s": 48.2,
+    "t_missao_s": 131.5,
+    "termino": "complete_task"
+  },
+  "tools": {
+    "contagem": {
+      "takeoff": 1,
+      "complete_task": 1
+    }
+  },
+  "vlm": {
+    "chamadas": 9,
+    "latencias_ms": [
+      812,
+      790,
+      1210
+    ]
+  },
+  "trajetoria": {
+    "distancia_m": 23.4
+  },
+  "seguranca": {
+    "agl_min_m": 1.9,
+    "obst_min_m": 3.2,
+    "colisoes": 0
+  },
+  "deteccao": {
+    "confirmadas": 1,
+    "falsos_positivos": 0
+  }
+}

@@ -1,0 +1,16 @@
+\begin{table}[t]
+  \caption{Results per condition (campaign \texttt{c02\_deslizamento}; mean $\pm$ sample s.d. ($N{-}1$); SR with 95\,\% Wilson CI; clock basis: simulation seconds (\texttt{/clock}); TTD = first TRUE confirmation of the runs that reached it ($k/n$), runs without one are right-censored at the 600\,s budget and left out of the mean).}
+  \label{tab:c02_deslizamento}
+  \centering
+  \begin{tabular}{lcccccc}
+    \toprule
+    Condition & N & SR (\%) & TTD (s) & Steps & Mission (s) & Path (m) \\
+    \midrule
+    Hybrid & 12 & 100 [76, 100] & 25.9 $\pm$ 9.4 (12/12) & 5.0 $\pm$ 0.0 & 36.4 $\pm$ 11.5 & 7.4 $\pm$ 1.4 \\
+    Fixed sweep & 12 & 0 [0, 24] & -- (0/12) & 3.9 $\pm$ 2.2 & 22.2 $\pm$ 2.2 & 4.1 $\pm$ 0.3 \\
+    Fixed sweep[emenda2] & 12 & 100 [76, 100] & 31.8 $\pm$ 7.4 (12/12) & 24.0 $\pm$ 0.0 & 52.9 $\pm$ 1.1 & 11.4 $\pm$ 0.3 \\
+    VLM-only & 12 & 25 [9, 53] & 31.2 $\pm$ 16.3 (3/12) & 5.1 $\pm$ 0.8 & 75.1 $\pm$ 51.4 & 8.8 $\pm$ 3.4 \\
+    YOLO-only & 12 & 33 [14, 61] & 19.6 $\pm$ 2.8 (4/12) & 5.0 $\pm$ 0.0 & 24.0 $\pm$ 7.5 & 7.4 $\pm$ 1.7 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
