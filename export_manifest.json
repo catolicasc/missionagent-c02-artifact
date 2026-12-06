@@ -9,7 +9,7 @@
     "artigo": "12ca38c896096fb78c15e3a80cf42cb95eb8a21d"
   },
   "arquivos_total": 922,
-  "bytes_total": 37333821,
+  "bytes_total": 37334307,
   "neutralizacao_por_regra": {
     "assistente_codigo": 1,
     "branch_executor": 3,
@@ -113,24 +113,27 @@
     },
     {
       "path": "npl-drone-artigo/results/c02_deslizamento/c02_deslizamento_passos.pdf",
-      "bytes": 22322,
-      "sha256": "44d2dcc3ce0d970879bbb50d260368616a657ee841aa5906e5111ea3520dcef4",
+      "bytes": 22373,
+      "sha256": "b4d3f3a222e656bf00300c47cf825d92f1133a35173ad1a60b9476811ac6d3e2",
       "sha256_origem": "44d2dcc3ce0d970879bbb50d260368616a657ee841aa5906e5111ea3520dcef4",
-      "neutralizacoes": 0
+      "neutralizacoes": 0,
+      "editado_a_mao": true
     },
     {
       "path": "npl-drone-artigo/results/c02_deslizamento/c02_deslizamento_sr.pdf",
-      "bytes": 15035,
-      "sha256": "4fd04b66ffab9864cf8f7fea519d0b05c36f4f0401d718fc3aa137393ca2146d",
+      "bytes": 15078,
+      "sha256": "9c364b0db93c59d4c3440ab786c7fa946caf9f72a2fc15ed00675311056df1f1",
       "sha256_origem": "4fd04b66ffab9864cf8f7fea519d0b05c36f4f0401d718fc3aa137393ca2146d",
-      "neutralizacoes": 0
+      "neutralizacoes": 0,
+      "editado_a_mao": true
     },
     {
       "path": "npl-drone-artigo/results/c02_deslizamento/c02_deslizamento_ttd_verdadeira_evento_s.pdf",
-      "bytes": 22174,
-      "sha256": "827b8a7b0245d501681107063cf86bbc5fdab1a892b76906c6cbe1cc53938003",
+      "bytes": 22211,
+      "sha256": "383ddd8f134692e4fb61ce36c08f6e65eb093ae1333544b32bac22211f45b3ca",
       "sha256_origem": "827b8a7b0245d501681107063cf86bbc5fdab1a892b76906c6cbe1cc53938003",
-      "neutralizacoes": 0
+      "neutralizacoes": 0,
+      "editado_a_mao": true
     },
     {
       "path": "npl-drone-artigo/results/c02_deslizamento/plano_c02.csv",
@@ -6008,8 +6011,8 @@
     },
     {
       "path": "reproduction/analysis/scripts/agregar_runs.py",
-      "bytes": 169623,
-      "sha256": "8b63850c7e3846d5535e37eb07a8af2151ba567ae6ec9ffcf3975be3a517d3e3",
+      "bytes": 169978,
+      "sha256": "b06315e27480061a973cbb4506aae92d4c330821d816b20f3e79d9f4b9e1b460",
       "sha256_origem": null,
       "neutralizacoes": 0,
       "editado_a_mao": true
@@ -6650,6 +6653,9 @@
   "edicoes_a_mao": {
     "alterados": [
       "README.md",
+      "npl-drone-artigo/results/c02_deslizamento/c02_deslizamento_passos.pdf",
+      "npl-drone-artigo/results/c02_deslizamento/c02_deslizamento_sr.pdf",
+      "npl-drone-artigo/results/c02_deslizamento/c02_deslizamento_ttd_verdadeira_evento_s.pdf",
       "npl-drone-tracking/docs/detector_historico.md",
       "npl-drone-tracking/docs/gravacao_runs.md",
       "npl-drone-tracking/docs/reproducao_c01.md",
@@ -6664,7 +6670,8 @@
       "npl-drone-tracking/tests/test_campanha_caminho_real_130.py",
       "npl-drone-tracking/tests/test_reconstruir_manifest.py",
       "npl-drone-tracking/tests/test_repontuar_projecao.py",
-      "npl-drone-tracking/tests/test_run_manifest.py"
+      "npl-drone-tracking/tests/test_run_manifest.py",
+      "reproduction/analysis/scripts/agregar_runs.py"
     ],
     "adicionados": [
       "reproduction/analysis/exemplos/c00_exemplo/run_001_7/manifest.json",

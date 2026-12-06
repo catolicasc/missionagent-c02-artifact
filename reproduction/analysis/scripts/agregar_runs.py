@@ -1668,6 +1668,16 @@ def _legenda_boxplot(ax) -> None:
     ax.legend(handles=h, loc="best", fontsize=5.5, frameon=False, handlelength=1.4)
 
 
+def _rotulo_figura(cond: str, idioma: str) -> str:
+    from textwrap import fill
+
+    base, sep, sufixo = rotulo(cond, idioma).partition("[")
+    linhas = [fill(base.replace("_", " "), width=9, break_on_hyphens=False)]
+    if sep:
+        linhas.append(fill(sep + sufixo, width=12, break_on_hyphens=False))
+    return "\n".join(linhas)
+
+
 def figuras(ag: dict[str, dict], saida: Path, campanha: str, rotulos: str = ROTULOS_PADRAO,
             ttd_metrica: str = "ttd_s", ttd_rotulo: str = "Time to detection (s)") -> list[str]:
     try:
@@ -1676,13 +1686,13 @@ def figuras(ag: dict[str, dict], saida: Path, campanha: str, rotulos: str = ROTU
         import matplotlib.pyplot as plt
     except Exception as e:  # noqa: BLE001
         return [f"matplotlib indisponivel ({e}); figuras nao geradas"]
-    plt.rcParams.update({"font.size": 8, "pdf.fonttype": 42, "figure.figsize": (3.5, 2.2)})
+    plt.rcParams.update({"font.size": 8, "pdf.fonttype": 42, "figure.figsize": (4.2, 2.65)})
     feitos = []
     conds = list(ag)
     fig, ax = plt.subplots()
     srs = [100 * ag[c]["sr"] for c in conds]
     err = [[100 * (ag[c]["sr"] - ag[c]["sr_ic_lo"]) for c in conds], [100 * (ag[c]["sr_ic_hi"] - ag[c]["sr"]) for c in conds]]
-    ax.bar([rotulo(c, rotulos) for c in conds], srs, yerr=err, capsize=3, color="#4C72B0")
+    ax.bar([_rotulo_figura(c, rotulos) for c in conds], srs, yerr=err, capsize=3, color="#4C72B0")
     ax.set_ylabel("Success rate (%)"); ax.set_ylim(0, 100)
     fig.tight_layout(); f = saida / f"{campanha}_sr.pdf"; fig.savefig(f); plt.close(fig); feitos.append(str(f))
     for m, rot in ((ttd_metrica, ttd_rotulo), ("passos", ROTULO_EIXO_PASSOS)):
@@ -1690,7 +1700,7 @@ def figuras(ag: dict[str, dict], saida: Path, campanha: str, rotulos: str = ROTU
         if not dados:
             continue
         fig, ax = plt.subplots()
-        nomes = [rotulo(c, rotulos) + (f"\n({ag[c]['ttd_alcance'][0]}/{ag[c]['ttd_alcance'][1]})" if m == TTD_C02 and ag[c].get("ttd_alcance") else "")
+        nomes = [_rotulo_figura(c, rotulos) + (f"\n({ag[c]['ttd_alcance'][0]}/{ag[c]['ttd_alcance'][1]})" if m == TTD_C02 and ag[c].get("ttd_alcance") else "")
                  for c in conds if m in ag[c]["metricas"]]
         try:
             ax.boxplot(dados, tick_labels=nomes)  # matplotlib >= 3.9
